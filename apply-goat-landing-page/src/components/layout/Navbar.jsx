@@ -9,10 +9,10 @@ const Navbar = () => {
           applyGOAT
         </Link>
         <div className="ml-10 space-x-6">
-          <Link to="/tutorial" className="text-white/90 hover:text-yellow-300 font-medium transition-colors duration-300 hover:underline">Tutorial</Link>
-          <Link to="/blogs" className="text-white/90 hover:text-yellow-300 font-medium transition-colors duration-300 hover:underline">Blogs</Link>
-          <Link to="/contact" className="text-white/90 hover:text-yellow-300 font-medium transition-colors duration-300 hover:underline">Contact</Link>
-          <Link to="/apply" className="bg-gradient-to-r from-blue-600/80 to-purple-600/80 text-white font-bold py-2 px-6 rounded-full hover:from-blue-700 hover:to-purple-700 transition-all duration-300 shadow-md hover:shadow-xl">
+          <Link to="/" className="text-white/90 hover:text-yellow-300 font-medium transition-colors duration-300 hover:underline">Tutorial</Link>
+          <Link to="/" className="text-white/90 hover:text-yellow-300 font-medium transition-colors duration-300 hover:underline">Blogs</Link>
+          <Link to="/" className="text-white/90 hover:text-yellow-300 font-medium transition-colors duration-300 hover:underline">Contact</Link>
+          <Link to="/" className="bg-gradient-to-r from-blue-600/80 to-purple-600/80 text-white font-bold py-2 px-6 rounded-full hover:from-blue-700 hover:to-purple-700 transition-all duration-300 shadow-md hover:shadow-xl">
             Apply Now
           </Link>
         </div>

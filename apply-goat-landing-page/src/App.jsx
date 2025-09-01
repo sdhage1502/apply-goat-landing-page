@@ -6,12 +6,14 @@ import StatsSection from './components/landing/StatsSection';
 import ATSScanSection from './components/home/ATSScanSection';
 import AutofillSection from './components/home/AutofillSection';
 import CompanyLogos from './components/home/CompanyLogos';
-
+import Herosection from './components/home/HeroSection';
 const App = () => {
   return (
     <Router>
       <div className="min-h-screen bg-gray-50">
+        
         <Navbar />
+
         <Routes>
           <Route
             path="/"
@@ -25,7 +27,17 @@ const App = () => {
               </>
             }
           />
+          <Route
+            path="/landing"
+            element={
+              <>
+                <LandingHero />
+                <StatsSection />
+              </>
+            }
+          />
         </Routes>
+    
       </div>
     </Router>
   );
