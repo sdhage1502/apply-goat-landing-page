@@ -13,6 +13,7 @@ const App = () => {
       <div className="min-h-screen bg-gray-50">
         
         <Navbar />
+        <Herosection />
 
         <Routes>
           <Route
